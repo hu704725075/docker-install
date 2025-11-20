@@ -1,0 +1,32 @@
+version: "3.9"
+
+services:
+  sg01_10801:
+    image: ginuerzh/gost
+    restart: always
+    network_mode: host
+    command: "-L socks5://0.0.0.0:10801"
+
+  sg01_10802:
+    image: ginuerzh/gost
+    restart: always
+    network_mode: host
+    command: "-L socks5://0.0.0.0:10802"
+
+  sg01_10803:
+    image: ginuerzh/gost
+    restart: always
+    network_mode: host
+    command: "-L socks5://0.0.0.0:10803"
+
+  sg01_10804:
+    image: ginuerzh/gost
+    restart: always
+    network_mode: host
+    command: "-L socks5://0.0.0.0:10804"
+
+  sg01_10805:
+    image: ginuerzh/gost
+    restart: always
+    network_mode: host
+    command: "-L socks5://0.0.0.0:10805"
